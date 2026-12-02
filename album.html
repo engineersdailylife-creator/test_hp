@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>アルバム | Trio ○○</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Old+Mincho:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">Trio ○○</a>
+      <nav class="nav">
+        <a href="members.html">メンバー</a>
+        <a href="history.html">活動履歴</a>
+        <a href="blog.html">練習ブログ</a>
+        <a href="album.html" aria-current="page">アルバム</a>
+        <a href="request.html">演奏依頼</a>
+        <a href="contact.html">SNS・お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-title wrap">
+    <h1>アルバム</h1>
+    <p>ALBUM</p>
+  </div>
+
+  <main class="page wrap">
+    <section>
+      <h2>写真</h2>
+      <!-- 写真は images/ に入れて --img:url(...) を書き換え。数は自由に増減OK -->
+      <div class="gallery">
+        <figure><div class="ph" style="--img:url(images/photo1.jpg)"></div><figcaption>2026.11 ロビーコンサート</figcaption></figure>
+        <figure><div class="ph" style="--img:url(images/photo2.jpg)"></div><figcaption>リハーサル風景</figcaption></figure>
+        <figure><div class="ph" style="--img:url(images/photo3.jpg)"></div><figcaption>2026.08 保育園 訪問演奏</figcaption></figure>
+        <figure><div class="ph" style="--img:url(images/photo4.jpg)"></div><figcaption>第1回 自主演奏会</figcaption></figure>
+        <figure><div class="ph" style="--img:url(images/photo5.jpg)"></div><figcaption>練習後のひとコマ</figcaption></figure>
+        <figure><div class="ph" style="--img:url(images/photo6.jpg)"></div><figcaption>楽器たち</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>ショート動画</h2>
+      <!--
+        ▼ 入れ方は2通り
+        (1) 自分で動画ファイルを置く：
+            <div class="short"><video src="videos/short1.mp4" controls playsinline></video></div>
+        (2) YouTube ショートを埋め込む（動画IDを書き換え）：
+            <div class="short"><iframe src="https://www.youtube.com/embed/動画ID" allowfullscreen></iframe></div>
+      -->
+      <div class="shorts">
+        <div class="short">ショート動画 1<br>（ここに埋め込み）</div>
+        <div class="short">ショート動画 2<br>（ここに埋め込み）</div>
+        <div class="short">ショート動画 3<br>（ここに埋め込み）</div>
+      </div>
+    </section>
+
+    <a class="back" href="index.html">← トップへ戻る</a>
+  </main>
+
+  <footer class="site-footer">&copy; Trio ○○</footer>
+</body>
+</html>
